@@ -4,6 +4,8 @@ import { useAuth } from '../context/AuthContext.jsx';
 
 const MENU = [
   { to: '/', label: 'Dashboard', roles: ['owner', 'manager', 'cashier', 'inventory', 'karigar'] },
+  { to: '/rates', label: 'Rates', roles: ['owner', 'manager', 'cashier', 'inventory'] },
+  { to: '/pricing', label: 'Pricing', roles: ['owner', 'manager', 'cashier'] },
   { to: '/users', label: 'Users', roles: ['owner', 'manager'] },
 ];
 
